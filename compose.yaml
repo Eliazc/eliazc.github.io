@@ -1,0 +1,9 @@
+name : portfolio-eliaz-chalony
+services:
+  portfolio:
+    build: .
+    container_name: portfolio-eliaz-chalony
+    ports:
+      - "8084:80"
+    restart: unless-stopped
+
